@@ -6,6 +6,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 const dirs = [
   path.join(root, ".next"),
+  path.join(root, ".turbo"),
   path.join(process.env.LOCALAPPDATA ?? "", "emotion-tracker-next"),
 ];
 
